@@ -2,7 +2,7 @@
 
 # String </br>
 ==Hàm format số: thêm dấu phẩy vào đơn vị nghìn và làm tròn đến n số sau dấu phẩy</br>
-console.log(formatNumber("0.156"));</br>
+console.log(formatNumber("0.156"));<br/>
 
 function formatNumber(str, n) {</br>
     str = Number(str).toFixed(n);</br>
