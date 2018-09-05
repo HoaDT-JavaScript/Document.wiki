@@ -1,22 +1,22 @@
-# Document
+# Document</br>
 
-# String 
-==Hàm format số: thêm dấu phẩy vào đơn vị nghìn và làm tròn đến n số sau dấu phẩy
-console.log(formatNumber("0.156"));
+# String </br>
+==Hàm format số: thêm dấu phẩy vào đơn vị nghìn và làm tròn đến n số sau dấu phẩy</br>
+console.log(formatNumber("0.156"));</br>
 
-function formatNumber(str, n) {
-    str = Number(str).toFixed(n);
-    var len = str.length;
-    var s = "";
-    var count = str.indexOf(".");
-    var i = count - 1;
-    while (i >= 0) {
-        s = s + str[count - 1 - i];
-        if (i % 3 == 0 && i != count - 1 && i != 0) s = s + ",";
-        i--;
-    }
-    for (i = count; i < len; i++)
-        s = s + str[i];
-    return s;
-}
+function formatNumber(str, n) {</br>
+    str = Number(str).toFixed(n);</br>
+    var len = str.length;</br>
+    var s = "";</br>
+    var count = str.indexOf(".");</br>
+    var i = count - 1;</br>
+    while (i >= 0) {</br>
+        s = s + str[count - 1 - i];</br>
+        if (i % 3 == 0 && i != count - 1 && i != 0) s = s + ",";</br>
+        i--;</br>
+    }</br>
+    for (i = count; i < len; i++)</br>
+        s = s + str[i];</br>
+    return s;</br>
+}</br>
 
